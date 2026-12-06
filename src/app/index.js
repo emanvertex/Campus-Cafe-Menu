@@ -11,7 +11,7 @@ const MENU = [
 export default function Index() {
   return (
     <View style={styles.container}>
-      <Text style={styles.title}>Your Cafe Name</Text>
+      <Text style={styles.title}>Campus Bites</Text>
       <Text style={styles.count}>{MENU.length} items on the menu</Text>
       <FlatList
         data={MENU}
